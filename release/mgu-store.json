@@ -1,0 +1,10 @@
+{
+  "apps": {
+    "aument_drive": {
+      "title": "Aument Drive",
+      "description": "Vehicle snapshots and tyre data for iDrive 7",
+      "icon": "aument_drive.png",
+      "iconSha256": "9d489ed7cdc9246b120e82aec687e63f5b91345913eb90b158750cac3497b65b"
+    }
+  }
+}

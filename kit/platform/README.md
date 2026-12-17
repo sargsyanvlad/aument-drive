@@ -1,0 +1,1 @@
+The vehicle-specific permissions.json is excluded from the public repository. Local packaging requires an independently reviewed, authorized permissions profile for the target environment. Keep it private. The web demo and server tests do not need it.

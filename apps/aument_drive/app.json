@@ -1,0 +1,41 @@
+{
+  "id": "aument_drive",
+  "title": "Aument Drive",
+  "version": "0.3.0",
+  "vendor": "Aument",
+  "loggingId": "AUM7",
+  "description": "Read-only vehicle snapshots, tyres and offline QR export for iDrive 7.",
+  "signals": {
+    "de.bmw.infotainment.vehicle.CDS": {
+      "statusEngineSpeed2": "rs",
+      "statusEngineTemperature": "rs"
+    },
+    "de.bmw.infotainment.vehicle.Vehicle2": { "statusCarSpeed2": "rs" },
+    "de.bmw.infotainment.KombiIF": {
+      "_optional": "fuel, range, odometer",
+      "statusRangeTankStatus": "rs"
+    },
+    "de.bmw.infotainment.vehicle.Vehicle": {
+      "_optional": "tyre pressure unit",
+      "statusNewCurrentUnitsStatusExt": "rs"
+    },
+    "de.bmw.infotainment.vehicle.TPMS": {
+      "_optional": "tyre temperatures and pressure",
+      "statusTyrePressure": "rs",
+      "statusTyreTemperature": "rs"
+    }
+  },
+  "screens": [
+    {
+      "name": "MAIN",
+      "kind": "canvas",
+      "title": "Aument Drive",
+      "buttons": [
+        ["BTN_HOME", "Overview"],
+        ["BTN_TYRES", "Tyres"],
+        ["BTN_EXPORT", "Snapshot QR"],
+        ["BTN_SYNC", "Sync"]
+      ]
+    }
+  ]
+}
